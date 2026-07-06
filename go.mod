@@ -79,7 +79,7 @@ require (
 	sigs.k8s.io/yaml v1.6.0
 )
 
-require github.com/getsentry/sentry-go/otel v0.44.1
+require github.com/getsentry/sentry-go/otel v0.47.0
 
 require github.com/hashicorp/golang-lru/v2 v2.0.7
 
